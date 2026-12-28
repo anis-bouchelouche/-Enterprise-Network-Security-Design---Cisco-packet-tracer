@@ -16,6 +16,7 @@ The topology is split into two connected environments:
 <p align="center">
   <img src="Topology.png" alt="Network Topology Diagram" width="900">
 </p>
+
 ---
 
 ## Architecture
@@ -113,9 +114,9 @@ All services sit behind defined security policies rather than being openly reach
 ---
 
 ## Repository Contents
-- `*.pkt` — Cisco Packet Tracer topology file
-- `topology.png` — network topology diagram
-- Device configuration files — exported running-configs for each router and switch
+- `Enterprise Network Design & Security Implementation.pkt` — Cisco Packet Tracer topology file
+- `Topology.png` — network topology diagram
+- `Configurations.txt` — exported running-configs for routers, switches, and ASA firewall
 
 ---
 
@@ -127,12 +128,8 @@ All services sit behind defined security policies rather than being openly reach
 ---
 
 ## Author
-**[Your Name]**
-[GitHub](https://github.com/your-username) • [LinkedIn](https://linkedin.com/in/your-profile)
+**Anis Bouchelouche**
+[GitHub](https://github.com/anis-bouchelouche) • [LinkedIn](https://www.linkedin.com/in/anis-bouchelouche-68176935a/)
 
 ## License
 Shared for educational purposes — feel free to fork and adapt for your own coursework or labs.
-
-
-[def]: opology.pn
-[def2]: def
